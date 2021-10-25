@@ -1,6 +1,7 @@
 Installing and configuring Athena
 
 !! NOT YET AVAILABLE ON EITHER STORE !!
+
 You can download Athena from either F-Droid, or from the Google Play Store. Athena is free on F-Droid, to encourage people to move towards free and open source apps. The app is paid on the Google Play Store, which acts as both a means of raising funding for the project, and an incentive to use F-Droid. However, both applications are the same.
 Setting Athena as your default assistant
 
